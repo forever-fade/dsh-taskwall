@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TaskWall",
+    "description": "Adds TaskWall to the left navigation beside Plugins and Automation tasks: search at the top, create tasks with the + button, and switch between a sticky-note wall and a Gantt view. Completing a task archives it with a 5-second undo; deleted tasks wait in the trash until you clear it, and nothing is purged automatically. All data stays in $DSH_HOME/taskwall/tasks.json on this machine, with no network requests, no telemetry, and no third-party runtime dependencies. v1 has no tags, priorities, subtasks, or AI tools.",
+    "detail": "docs/DETAIL.md"
+  }
+}

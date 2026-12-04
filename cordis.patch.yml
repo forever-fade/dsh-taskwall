@@ -1,0 +1,6 @@
+# TaskWall bundle patch: insert the Host plugin row.
+# A later patch layer (the user's profile) can override this row by id.
+- insert:
+    - id: taskwall
+      name: dsh-taskwall
+      config: {}

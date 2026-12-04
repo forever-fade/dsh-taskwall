@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a reproducible problem with TaskWall
+title: "[bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste task data, data-file contents, tokens, or personal paths. Redact screenshots and logs.
+  - type: input
+    id: version
+    attributes:
+      label: TaskWall version
+      placeholder: "0.6.0"
+    validations:
+      required: true
+  - type: input
+    id: dsh
+    attributes:
+      label: DSH version and OS
+      placeholder: "DSH Desktop 0.2.2-rc.5, Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open TaskWall
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and console errors
+      description: Redact task titles, notes, tokens, and personal paths.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I restarted DSH after a Host-side update and refreshed the page
+        - label: I searched existing issues

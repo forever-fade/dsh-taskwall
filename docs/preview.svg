@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="16" fill="#F3F5F9"/>
+  <rect x="0.5" y="0.5" width="639" height="299" rx="15.5" fill="none" stroke="#E1E6EF"/>
+
+  <!-- search bar -->
+  <rect x="32" y="32" width="576" height="34" rx="10" fill="#FCFDFF" stroke="#E1E6EF"/>
+  <circle cx="54" cy="49" r="5.5" fill="none" stroke="#7F8A9B" stroke-width="2"/>
+  <path d="M58.5 53.5 62 57" fill="none" stroke="#7F8A9B" stroke-width="2" stroke-linecap="round"/>
+  <rect x="72" y="46" width="120" height="6" rx="3" fill="#C6CFDC"/>
+  <path d="M558 44h24M558 49h24M558 54h24" fill="none" stroke="#8A94A6" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="566" cy="44" r="2.6" fill="#FCFDFF" stroke="#8A94A6" stroke-width="1.8"/>
+  <circle cx="576" cy="49" r="2.6" fill="#FCFDFF" stroke="#8A94A6" stroke-width="1.8"/>
+  <circle cx="563" cy="54" r="2.6" fill="#FCFDFF" stroke="#8A94A6" stroke-width="1.8"/>
+
+  <!-- sticky-note wall: amber note -->
+  <g transform="translate(32,76)">
+    <rect width="260" height="58" rx="10" fill="#FFF8E9" stroke="#EADFC4"/>
+    <rect x="10" y="10" width="5" height="38" rx="2.5" fill="#E2B14E"/>
+    <rect x="24" y="9" width="120" height="7" rx="3.5" fill="#555E6C"/>
+    <rect x="24" y="22" width="200" height="5" rx="2.5" fill="#B9C1CD"/>
+    <rect x="24" y="31" width="160" height="5" rx="2.5" fill="#C9D1DE"/>
+    <rect x="24" y="42" width="52" height="9" rx="4.5" fill="#F3E6C8"/>
+    <rect x="231" y="11" width="14" height="2.2" rx="1.1" fill="#A9B3C1"/>
+    <rect x="236.5" y="8.6" width="3" height="2.4" rx="1.2" fill="#A9B3C1"/>
+    <rect x="233" y="14.4" width="10" height="9" rx="1.8" fill="none" stroke="#A9B3C1" stroke-width="1.6"/>
+    <circle cx="238" cy="41" r="8" fill="none" stroke="#C99A3F" stroke-width="2"/>
+  </g>
+
+  <!-- sticky-note wall: completed blue note -->
+  <g transform="translate(32,143)">
+    <rect width="260" height="58" rx="10" fill="#EEF3FF" stroke="#D2DDF8"/>
+    <rect x="10" y="10" width="5" height="38" rx="2.5" fill="#4D6BFE"/>
+    <rect x="24" y="9" width="120" height="7" rx="3.5" fill="#555E6C"/>
+    <rect x="24" y="22" width="200" height="5" rx="2.5" fill="#B9C1CD"/>
+    <rect x="24" y="31" width="160" height="5" rx="2.5" fill="#C9D1DE"/>
+    <rect x="24" y="42" width="52" height="9" rx="4.5" fill="#DCE6FF"/>
+    <rect x="231" y="11" width="14" height="2.2" rx="1.1" fill="#A9B3C1"/>
+    <rect x="236.5" y="8.6" width="3" height="2.4" rx="1.2" fill="#A9B3C1"/>
+    <rect x="233" y="14.4" width="10" height="9" rx="1.8" fill="none" stroke="#A9B3C1" stroke-width="1.6"/>
+    <circle cx="238" cy="41" r="8" fill="#4D6BFE"/>
+    <path d="M234 41.2l3 3 5-6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- sticky-note wall: mint note -->
+  <g transform="translate(32,210)">
+    <rect width="260" height="58" rx="10" fill="#EAF7EF" stroke="#CBE6D8"/>
+    <rect x="10" y="10" width="5" height="38" rx="2.5" fill="#6FBE96"/>
+    <rect x="24" y="9" width="120" height="7" rx="3.5" fill="#555E6C"/>
+    <rect x="24" y="22" width="200" height="5" rx="2.5" fill="#B9C1CD"/>
+    <rect x="24" y="31" width="160" height="5" rx="2.5" fill="#C9D1DE"/>
+    <rect x="24" y="42" width="52" height="9" rx="4.5" fill="#D8EFE2"/>
+    <rect x="231" y="11" width="14" height="2.2" rx="1.1" fill="#A9B3C1"/>
+    <rect x="236.5" y="8.6" width="3" height="2.4" rx="1.2" fill="#A9B3C1"/>
+    <rect x="233" y="14.4" width="10" height="9" rx="1.8" fill="none" stroke="#A9B3C1" stroke-width="1.6"/>
+    <circle cx="238" cy="41" r="8" fill="none" stroke="#5FAE87" stroke-width="2"/>
+  </g>
+
+  <!-- archive statistics -->
+  <rect x="312" y="76" width="92" height="36" rx="9" fill="#FCFDFF" stroke="#E1E6EF"/>
+  <rect x="326" y="86" width="28" height="11" rx="3" fill="#47505E"/>
+  <rect x="326" y="103" width="46" height="5" rx="2.5" fill="#C6CFDC"/>
+  <circle cx="390" cy="91" r="3.5" fill="#4D6BFE"/>
+
+  <rect x="414" y="76" width="92" height="36" rx="9" fill="#FCFDFF" stroke="#E1E6EF"/>
+  <rect x="428" y="86" width="22" height="11" rx="3" fill="#47505E"/>
+  <rect x="428" y="103" width="40" height="5" rx="2.5" fill="#C6CFDC"/>
+  <circle cx="492" cy="91" r="3.5" fill="#3AAE6E"/>
+
+  <rect x="516" y="76" width="92" height="36" rx="9" fill="#FCFDFF" stroke="#E1E6EF"/>
+  <rect x="530" y="86" width="30" height="11" rx="3" fill="#47505E"/>
+  <rect x="530" y="103" width="44" height="5" rx="2.5" fill="#C6CFDC"/>
+  <circle cx="594" cy="91" r="3.5" fill="#E2B14E"/>
+
+  <!-- gantt timeline -->
+  <rect x="312" y="120" width="296" height="148" rx="10" fill="#FCFDFF" stroke="#E1E6EF"/>
+  <path d="M322 120h276a10 10 0 0 1 10 10v10H312v-10a10 10 0 0 1 10-10Z" fill="#F7F9FC"/>
+  <path d="M312 140h296" fill="none" stroke="#E4E9F1"/>
+  <path d="M372 120v148" fill="none" stroke="#E4E9F1"/>
+  <rect x="462" y="127" width="56" height="6" rx="3" fill="#C0C9D6"/>
+  <path d="M402 140v128M432 140v128M462 140v128M492 140v128M522 140v128M552 140v128M582 140v128" fill="none" stroke="#EFF2F7"/>
+  <path d="M312 172h296M312 204h296M312 236h296" fill="none" stroke="#EFF2F7"/>
+  <polygon points="470,141 475,148 465,148" fill="#D96A62"/>
+  <path d="M470 148v118" fill="none" stroke="#D96A62" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <rect x="324" y="153.5" width="34" height="5" rx="2.5" fill="#A9B3C1"/>
+  <rect x="324" y="185.5" width="28" height="5" rx="2.5" fill="#A9B3C1"/>
+  <rect x="324" y="217.5" width="36" height="5" rx="2.5" fill="#A9B3C1"/>
+  <rect x="324" y="249.5" width="24" height="5" rx="2.5" fill="#A9B3C1"/>
+  <rect x="376" y="151" width="118" height="10" rx="4" fill="#4D6BFE"/>
+  <polygon points="502,150 508,156 502,162 496,156" fill="#3AAE6E"/>
+  <rect x="406" y="183" width="99" height="10" rx="4" fill="#8FA5FF"/>
+  <polygon points="512,182 518,188 512,194 506,188" fill="#3AAE6E"/>
+  <rect x="390" y="215" width="140" height="10" rx="4" fill="#C7D2FE"/>
+  <polygon points="538,214 544,220 538,226 532,220" fill="#3AAE6E"/>
+  <rect x="420" y="247" width="64" height="10" rx="4" fill="#DDE2EB"/>
+
+  <!-- floating add button -->
+  <circle cx="586" cy="256" r="23" fill="#F3F5F9"/>
+  <circle cx="586" cy="256" r="18" fill="#4D6BFE"/>
+  <path d="M586 247.5v17M577.5 256h17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

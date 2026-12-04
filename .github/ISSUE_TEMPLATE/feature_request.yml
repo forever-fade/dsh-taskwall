@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a change to TaskWall
+title: "[feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do that the plugin makes difficult?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope check
+      description: TaskWall v1 deliberately excludes tags/priority/subtasks, reminders, collaboration, cloud sync and AI tools. If the request touches these, explain why it should be reconsidered.
