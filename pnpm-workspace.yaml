@@ -1,4 +1,4 @@
-# pnpm settings for this single-package repository.
+# pnpm 11 build approvals.
 # esbuild needs its install script to place the platform binary.
-onlyBuiltDependencies:
-  - esbuild
+allowBuilds:
+  esbuild: true
